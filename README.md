@@ -36,3 +36,18 @@ dotnet run
 La primera vez, configura tambien `Jwt:Key` con User Secrets siguiendo los pasos
 anteriores. Las migraciones originales de SQL Server se conservan; SQLite tiene su
 propio contexto y conjunto de migraciones.
+
+## Crear el administrador inicial
+
+Deten la API si esta en ejecucion. Ejecuta este comando una sola vez desde la raiz
+del repositorio; crea el administrador solo si la tabla de usuarios esta vacia:
+
+```powershell
+dotnet run --project VentasSiul.API -- --create-admin
+```
+
+Ingresa el nombre de usuario, nombre completo y, opcionalmente, correo. La contraseña
+se solicita sin mostrarla y debe tener al menos 12 caracteres; luego se pide confirmarla.
+El proceso aplica las migraciones SQLite antes de crear la cuenta. Si ya hay cualquier
+usuario, termina sin modificar cuentas. Al terminar, inicia la API normalmente con
+`dotnet run --project VentasSiul.API`; ese modo requiere la clave JWT configurada.

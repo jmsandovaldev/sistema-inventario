@@ -9,6 +9,38 @@ using VentasSiul.API.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
+var createAdmin = args.Length == 1 && args[0] == "--create-admin";
+
+var sqliteConnection = new SqliteConnectionStringBuilder(
+    builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? "Data Source=App_Data/ventas-siul.db");
+if (!Path.IsPathRooted(sqliteConnection.DataSource))
+{
+    sqliteConnection.DataSource = Path.GetFullPath(
+        Path.Combine(builder.Environment.ContentRootPath, sqliteConnection.DataSource));
+}
+
+var databaseDirectory = Path.GetDirectoryName(sqliteConnection.DataSource);
+if (!string.IsNullOrEmpty(databaseDirectory))
+{
+    Directory.CreateDirectory(databaseDirectory);
+}
+
+if (createAdmin)
+{
+    var options = new DbContextOptionsBuilder<SqliteApplicationDbContext>()
+        .UseSqlite(sqliteConnection.ConnectionString)
+        .Options;
+    await using var dbContext = new SqliteApplicationDbContext(options);
+    await AdminBootstrapper.CreateAdminAsync(dbContext);
+    return;
+}
+
+builder.Services.AddDbContext<SqliteApplicationDbContext>(options =>
+    options.UseSqlite(sqliteConnection.ConnectionString));
+builder.Services.AddScoped<ApplicationDbContext>(serviceProvider =>
+    serviceProvider.GetRequiredService<SqliteApplicationDbContext>());
+
 var jwtKey = builder.Configuration["Jwt:Key"];
 if (string.IsNullOrWhiteSpace(jwtKey))
 {
@@ -41,31 +73,11 @@ builder.Services.AddSwaggerGen(c =>
         Description = "Ingresa el token JWT con el prefijo 'Bearer '"
     });
 
-        c.AddSecurityRequirement(document => new OpenApiSecurityRequirement
+    c.AddSecurityRequirement(document => new OpenApiSecurityRequirement
     {
         [new OpenApiSecuritySchemeReference("Bearer", document)] = new List<string>()
     });
 });
-
-var sqliteConnection = new SqliteConnectionStringBuilder(
-    builder.Configuration.GetConnectionString("DefaultConnection")
-    ?? "Data Source=App_Data/ventas-siul.db");
-if (!Path.IsPathRooted(sqliteConnection.DataSource))
-{
-    sqliteConnection.DataSource = Path.GetFullPath(
-        Path.Combine(builder.Environment.ContentRootPath, sqliteConnection.DataSource));
-}
-
-var databaseDirectory = Path.GetDirectoryName(sqliteConnection.DataSource);
-if (!string.IsNullOrEmpty(databaseDirectory))
-{
-    Directory.CreateDirectory(databaseDirectory);
-}
-
-builder.Services.AddDbContext<SqliteApplicationDbContext>(options =>
-    options.UseSqlite(sqliteConnection.ConnectionString));
-builder.Services.AddScoped<ApplicationDbContext>(serviceProvider =>
-    serviceProvider.GetRequiredService<SqliteApplicationDbContext>());
 
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
