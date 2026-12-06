@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="NuGet.config" />
+  </Folder>
+  <Project Path="VentasSiul.API/VentasSiul.API.csproj" />
+  <Project Path="VentasSiul.Escritorio/VentasSiul.Escritorio.csproj" />
+  <Project Path="VentasSiul.Models/VentasSiul.Models.csproj" />
+  <Project Path="VentasSiul.Web/VentasSiul.Web.csproj" />
+</Solution>

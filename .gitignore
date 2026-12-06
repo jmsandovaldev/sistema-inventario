@@ -1,0 +1,25 @@
+# Build output
+**/bin/
+**/obj/
+
+# IDE and user-specific files
+.vs/
+**/*.user
+**/*.suo
+*.slnLaunch.user
+**/Properties/launchSettings.json
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+**/appsettings.*.local.json
+**/secrets.json
+
+# Vendored dependencies and package output
+**/wwwroot/lib/
+**/packages/
+
+# Logs and temporary files
+*.log
+*.tmp

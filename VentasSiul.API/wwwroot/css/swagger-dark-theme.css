@@ -1,0 +1,386 @@
+/* ============================================ */
+/* VENTASSIUL - TEMA OSCURO PARA SWAGGER       */
+/* ============================================ */
+
+/* Fondo general */
+body {
+    background-color: #1e1e23 !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui {
+    background-color: #1e1e23 !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui .wrapper {
+    background-color: #1e1e23 !important;
+}
+
+/* Barra superior */
+.swagger-ui .topbar {
+    background-color: #2c3e50 !important;
+    border-bottom: 2px solid #3498db !important;
+}
+
+.swagger-ui .topbar .download-url-wrapper .select-label {
+    color: #ffffff !important;
+}
+
+.swagger-ui .topbar .download-url-wrapper input[type=text] {
+    background-color: #1e1e23 !important;
+    color: #ffffff !important;
+    border: 1px solid #3498db !important;
+}
+
+/* Título */
+.swagger-ui .info .title {
+    color: #ffffff !important;
+}
+
+.swagger-ui .info .title small {
+    background-color: #3498db !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui .info .title small.version-stamp {
+    background-color: #2ecc71 !important;
+}
+
+.swagger-ui .info p,
+.swagger-ui .info li,
+.swagger-ui .info a {
+    color: #b0b0b0 !important;
+}
+
+/* Secciones (controladores) */
+.swagger-ui .opblock-tag {
+    background-color: #2c3e50 !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid #3498db !important;
+}
+
+.swagger-ui .opblock-tag:hover {
+    background-color: #34495e !important;
+}
+
+.swagger-ui .opblock-tag-section {
+    background-color: #1e1e23 !important;
+}
+
+.swagger-ui .opblock-tag-section h3 {
+    color: #ffffff !important;
+}
+
+/* Endpoints */
+.swagger-ui .opblock {
+    background-color: #2a2a30 !important;
+    border: 1px solid #3e3e42 !important;
+    border-radius: 5px !important;
+}
+
+.swagger-ui .opblock .opblock-summary {
+    border-bottom: 1px solid #3e3e42 !important;
+}
+
+.swagger-ui .opblock .opblock-summary-description {
+    color: #b0b0b0 !important;
+}
+
+.swagger-ui .opblock .opblock-summary-path {
+    color: #ffffff !important;
+}
+
+.swagger-ui .opblock .opblock-summary-path__deprecated {
+    color: #b0b0b0 !important;
+}
+
+/* GET - Azul */
+.swagger-ui .opblock.opblock-get {
+    background-color: #1a3a52 !important;
+    border-color: #3498db !important;
+}
+
+.swagger-ui .opblock.opblock-get .opblock-summary-method {
+    background-color: #3498db !important;
+}
+
+/* POST - Verde */
+.swagger-ui .opblock.opblock-post {
+    background-color: #1a4a2e !important;
+    border-color: #2ecc71 !important;
+}
+
+.swagger-ui .opblock.opblock-post .opblock-summary-method {
+    background-color: #2ecc71 !important;
+}
+
+/* PUT - Naranja */
+.swagger-ui .opblock.opblock-put {
+    background-color: #4a3a1a !important;
+    border-color: #f39c12 !important;
+}
+
+.swagger-ui .opblock.opblock-put .opblock-summary-method {
+    background-color: #f39c12 !important;
+}
+
+/* DELETE - Rojo */
+.swagger-ui .opblock.opblock-delete {
+    background-color: #4a1a1a !important;
+    border-color: #e74c3c !important;
+}
+
+.swagger-ui .opblock.opblock-delete .opblock-summary-method {
+    background-color: #e74c3c !important;
+}
+
+/* PATCH - Púrpura */
+.swagger-ui .opblock.opblock-patch {
+    background-color: #3a1a4a !important;
+    border-color: #9b59b6 !important;
+}
+
+.swagger-ui .opblock.opblock-patch .opblock-summary-method {
+    background-color: #9b59b6 !important;
+}
+
+/* Detalles del endpoint */
+.swagger-ui .opblock-body {
+    background-color: #1e1e23 !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui .opblock-body pre {
+    background-color: #2a2a30 !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui .opblock-description-wrapper p {
+    color: #b0b0b0 !important;
+}
+
+.swagger-ui .opblock-external-docs-wrapper {
+    background-color: #2a2a30 !important;
+}
+
+/* Modelos */
+.swagger-ui .model-box {
+    background-color: #2a2a30 !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui .model {
+    color: #ffffff !important;
+}
+
+.swagger-ui .model-title {
+    color: #ffffff !important;
+}
+
+.swagger-ui .model-toggle {
+    color: #3498db !important;
+}
+
+.swagger-ui .property-row {
+    border-bottom: 1px solid #3e3e42 !important;
+}
+
+.swagger-ui .property.primitive {
+    color: #b0b0b0 !important;
+}
+
+.swagger-ui .prop-type {
+    color: #3498db !important;
+}
+
+.swagger-ui .prop-format {
+    color: #9b59b6 !important;
+}
+
+/* Tablas */
+.swagger-ui table thead tr th {
+    background-color: #2c3e50 !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid #3498db !important;
+}
+
+.swagger-ui table tbody tr td {
+    background-color: #1e1e23 !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid #3e3e42 !important;
+}
+
+/* Inputs y Textareas */
+.swagger-ui input[type=text],
+.swagger-ui input[type=email],
+.swagger-ui input[type=password],
+.swagger-ui input[type=search],
+.swagger-ui textarea,
+.swagger-ui select {
+    background-color: #2a2a30 !important;
+    color: #ffffff !important;
+    border: 1px solid #3498db !important;
+}
+
+.swagger-ui input[type=text]:focus,
+.swagger-ui textarea:focus {
+    border-color: #2ecc71 !important;
+    box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.3) !important;
+}
+
+/* Botones */
+.swagger-ui .btn {
+    background-color: #3498db !important;
+    color: #ffffff !important;
+    border: 1px solid #3498db !important;
+    border-radius: 4px !important;
+}
+
+.swagger-ui .btn:hover {
+    background-color: #2980b9 !important;
+}
+
+.swagger-ui .btn.execute {
+    background-color: #2ecc71 !important;
+    border-color: #2ecc71 !important;
+}
+
+.swagger-ui .btn.execute:hover {
+    background-color: #27ae60 !important;
+}
+
+.swagger-ui .btn.cancel {
+    background-color: #e74c3c !important;
+    border-color: #e74c3c !important;
+}
+
+.swagger-ui .btn.authorize {
+    background-color: #f39c12 !important;
+    border-color: #f39c12 !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui .btn.authorize:hover {
+    background-color: #e67e22 !important;
+}
+
+/* Respuestas */
+.swagger-ui .responses-inner {
+    background-color: #1e1e23 !important;
+}
+
+.swagger-ui .response-col_status {
+    color: #2ecc71 !important;
+}
+
+.swagger-ui .response-col_links {
+    color: #3498db !important;
+}
+
+/* Modal de Authorize */
+.swagger-ui .dialog-ux .modal-ux {
+    background-color: #2a2a30 !important;
+    border: 1px solid #3498db !important;
+}
+
+.swagger-ui .dialog-ux .modal-ux-header {
+    background-color: #2c3e50 !important;
+    border-bottom: 1px solid #3498db !important;
+}
+
+.swagger-ui .dialog-ux .modal-ux-header h3 {
+    color: #ffffff !important;
+}
+
+.swagger-ui .dialog-ux .modal-ux-content {
+    background-color: #2a2a30 !important;
+    color: #ffffff !important;
+}
+
+.swagger-ui .dialog-ux .modal-ux-content p {
+    color: #b0b0b0 !important;
+}
+
+.swagger-ui .dialog-ux .modal-ux-content label {
+    color: #ffffff !important;
+}
+
+/* Esquemas */
+.swagger-ui section.models {
+    background-color: #2a2a30 !important;
+    border: 1px solid #3e3e42 !important;
+}
+
+.swagger-ui section.models h4 {
+    color: #ffffff !important;
+    border-bottom: 1px solid #3e3e42 !important;
+}
+
+.swagger-ui section.models .model-container {
+    background-color: #1e1e23 !important;
+    border: 1px solid #3e3e42 !important;
+}
+
+/* Barra de autenticación */
+.swagger-ui .scheme-container {
+    background-color: #2c3e50 !important;
+    border-bottom: 1px solid #3498db !important;
+    box-shadow: none !important;
+}
+
+.swagger-ui .scheme-container .schemes-title {
+    color: #ffffff !important;
+}
+
+/* Selects */
+.swagger-ui .opblock .opblock-summary .opblock-summary-control svg {
+    fill: #ffffff !important;
+}
+
+/* Loading */
+.swagger-ui .loading-container .loading::after {
+    border-color: #3498db !important;
+}
+
+/* Markdown */
+.swagger-ui .markdown p,
+.swagger-ui .markdown code,
+.swagger-ui .renderedMarkdown p {
+    color: #b0b0b0 !important;
+}
+
+.swagger-ui .markdown code {
+    background-color: #2a2a30 !important;
+    color: #e74c3c !important;
+}
+
+/* Servers */
+.swagger-ui .servers > label {
+    color: #ffffff !important;
+}
+
+.swagger-ui .servers > label select {
+    background-color: #2a2a30 !important;
+    color: #ffffff !important;
+    border: 1px solid #3498db !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e23;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3498db;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2980b9;
+}
