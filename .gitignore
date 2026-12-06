@@ -15,6 +15,9 @@
 !.env.example
 **/appsettings.*.local.json
 **/secrets.json
+**/App_Data/*.db
+**/App_Data/*.db-shm
+**/App_Data/*.db-wal
 
 # Vendored dependencies and package output
 **/wwwroot/lib/
